@@ -7,7 +7,6 @@ const MainLayout = () => {
   return (
     <div>
       <Navber />
-      {/* <Home/> */}
       <Outlet />
     </div>
   );

@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 const Home = () => {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center  p-4">
@@ -13,12 +15,12 @@ const Home = () => {
 
       {/* Action Buttons */}
       <div className="flex flex-col sm:flex-row gap-4">
-        <a href="/tasks" className="bg-orange-500 text-white px-6 py-3 rounded-lg shadow-lg hover:bg-orange-600 transition">
+        <Link to="/mainlayout/tasks" className="bg-orange-500 text-white px-6 py-3 rounded-lg shadow-lg hover:bg-orange-600 transition">
           View Tasks
-        </a>
-        <a href="/tasks" className="bg-white text-orange-500 px-6 py-3 rounded-lg shadow hover:bg-orange-100 transition">
+        </Link>
+        <Link to="/mainlayout/taskform" className="bg-white text-orange-500 px-6 py-3 rounded-lg shadow hover:bg-orange-100 transition">
           Add New Task
-        </a>
+        </Link>
       </div>
 
       {/* Optional Image / Illustration */}

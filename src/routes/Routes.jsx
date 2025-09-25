@@ -5,6 +5,7 @@ import Tasks from "../components/Tasks";
 import Completed from "../components/Completed";
 import MainLayout from "../layout/MainLayout";
 import { App } from "../App";
+import TaskForm from "../components/TasksFrom";
 
 export const Routes = createBrowserRouter([
   {
@@ -15,6 +16,10 @@ export const Routes = createBrowserRouter([
     path: "/mainlayout",
     element: <MainLayout />,
     children: [
+      {
+        index: true,
+        element: <Home />,
+      },
       {
         path: "home",
         element: <Home />,
@@ -30,6 +35,10 @@ export const Routes = createBrowserRouter([
       {
         path: "completed",
         element: <Completed />,
+      },
+      {
+        path: "taskform",
+        element: <TaskForm />,
       },
     ],
   },

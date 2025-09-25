@@ -17,7 +17,7 @@ const Navber = () => {
 
         {/* Menu */}
         <ul className="flex  w-full sm:w-0 justify-around sm:justify-end  my-4  md:flex space-x-6 text-gray-700 font-medium">
-          <Link to="mainlayout" className="hover:text-orange-500 cursor-pointer transition-colors duration-300">
+          <Link to="home" className="hover:text-orange-500 cursor-pointer transition-colors duration-300">
             Home
           </Link>
           <Link to="about" className="hover:text-orange-500 cursor-pointer transition-colors duration-300">
