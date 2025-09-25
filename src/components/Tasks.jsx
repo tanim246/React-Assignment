@@ -39,7 +39,7 @@ const Tasks = () => {
         <div className="">
           {/* Task Card 1 */}
           <div className="grid grid-cols sm:grid-cols-2   gap-6">
-            {data.slice(0, 24).map((data) => (
+            {data.slice(0, 32).map((data) => (
               <div className="bg-white/90 w-full border border-orange-300 p-5 rounded-se-4xl shadow ">
                 {/* Title */}
                 <div className="flex justify-between">
